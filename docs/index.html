@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VÉRTICE IA BOT — Download Oficial para Windows</title>
+  <meta name="description" content="Baixe o instalador oficial do VÉRTICE IA BOT para Windows 10 e 11 (64-bits). Automação fiscal inteligente e Área de Transferência Rápida." />
+  <style>
+    :root {
+      --midnight: #0B1120;
+      --surface: #111C33;
+      --surface-soft: #172542;
+      --border: #1E293B;
+      --accent: #06B6D4;
+      --accent-glow: #38BDF8;
+      --success: #10B981;
+      --success-hover: #059669;
+      --text-main: #F8FAFC;
+      --text-sec: #94A3B8;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.35);
+      --warn-fg: #FCD34D;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #132347 0%, var(--midnight) 62%);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 36px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0E7490, var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--midnight);
+      box-shadow: 0 0 20px rgba(6, 182, 212, 0.35);
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-sec);
+    }
+
+    .badge-verified {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6EE7B7;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, rgba(17, 28, 51, 0.95), rgba(11, 17, 32, 0.96));
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      border-radius: 18px;
+      padding: 38px 32px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 28px;
+    }
+
+    .version-pill {
+      display: inline-block;
+      background: rgba(6, 182, 212, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent-glow);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.4px;
+    }
+
+    .hero-desc {
+      color: var(--text-sec);
+      max-width: 640px;
+      margin: 0 auto 28px;
+      font-size: 16px;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, var(--success), var(--success-hover));
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 16px 36px;
+      border-radius: 12px;
+      box-shadow: 0 10px 28px rgba(16, 185, 129, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-download:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(16, 185, 129, 0.48);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--text-sec);
+    }
+
+    .sha-box {
+      margin-top: 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(7, 13, 25, 0.75);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      color: #CBD5E1;
+      max-width: 100%;
+      overflow-x: auto;
+    }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 700;
+      margin: 32px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(6, 182, 212, 0.18);
+      color: var(--accent-glow);
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .step-card h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .step-card p, .step-card li {
+      font-size: 13.5px;
+      color: var(--text-sec);
+    }
+
+    .step-card ol {
+      padding-left: 18px;
+      margin-top: 6px;
+    }
+
+    .step-card li { margin-bottom: 4px; }
+
+    code {
+      background: rgba(7, 13, 25, 0.8);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: var(--accent-glow);
+      font-family: Consolas, monospace;
+      font-size: 12.5px;
+    }
+
+    .win11-box {
+      margin-top: 18px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    .win11-box h4 {
+      color: var(--warn-fg);
+      font-size: 14.5px;
+      margin-bottom: 6px;
+    }
+
+    .win11-box p {
+      font-size: 13.5px;
+      color: #E2E8F0;
+    }
+
+    footer {
+      margin-top: 44px;
+      text-align: center;
+      font-size: 12.5px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">V</div>
+        <div>
+          <div class="brand-title">VÉRTICE IA BOT</div>
+          <div class="brand-sub">Automação Fiscal &amp; Área de Transferência Inteligente</div>
+        </div>
+      </div>
+      <div class="badge-verified">✓ Instalador Verificado SHA-256</div>
+    </header>
+
+    <main>
+      <section class="hero-card">
+        <div class="version-pill" id="ver-pill">Versão Mais Recente • Windows 10 / 11 (64-bits)</div>
+        <h1>Baixar VÉRTICE IA BOT para Windows</h1>
+        <p class="hero-desc">
+          Instalador oficial completo com atualização automática integrada, Área de Transferência Rápida
+          (<code>Ctrl + '</code>) na bandeja do sistema e emissão automatizada FGTS Digital, DCTFWeb, DAS MEI e Relatório Fiscal.
+        </p>
+
+        <a
+          id="btn-dl"
+          class="btn-download"
+          href="https://github.com/jgabrielmd100-art/vertice-ia-bot-releases/releases/latest/download/Instalador_Vertice_IA_Bot_Completo.exe"
+        >
+          <span>⬇ Baixar Instalador Oficial (.exe)</span>
+        </a>
+
+        <div class="meta-row">
+          <span id="meta-ver">📦 Pacote Completo Offline</span>
+          <span id="meta-size">💻 Windows 10 e Windows 11</span>
+          <span>🔄 Auto-Update Integrado</span>
+        </div>
+
+        <div class="sha-box" id="sha-wrap" style="display:none;">
+          <span id="sha-txt"></span>
+        </div>
+      </section>
+
+      <h2 class="section-title">🛡️ Guia Rápido: Como liberar o download e instalar em 30 segundos</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>No Navegador (Chrome ou Edge)</h3>
+          <p>Como o sistema recebe atualizações frequentes, o navegador pode perguntar se deseja manter o arquivo:</p>
+          <ol>
+            <li>No topo direito do navegador (Downloads), clique nos <strong>três pontinhos (⋯)</strong> ao lado do arquivo.</li>
+            <li>Clique em <strong>Manter</strong> e depois em <strong>Manter assim mesmo</strong>.</li>
+          </ol>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Na Instalação (Tela Azul do Windows)</h3>
+          <p>Ao abrir o instalador pela primeira vez, se aparecer a janela azul do Windows SmartScreen:</p>
+          <ol>
+            <li>Clique no texto sublinhado <strong>Mais informações</strong>.</li>
+            <li>Clique no botão <strong>Executar assim mesmo</strong> e conclua a instalação.</li>
+          </ol>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Pronto para Usar nos Ícones do Relógio</h3>
+          <p>Após instalar, o Vértice fica sempre disponível nos <strong>ícones menores ao lado do relógio</strong>:</p>
+          <ol>
+            <li>Use <code>Ctrl + '</code> em qualquer tela para colar CNPJs e dados rápidos.</li>
+            <li>Para emitir guias, abra o Vértice e clique em <strong>⚡ Ligar Navegador</strong>.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="win11-box">
+        <h4>💡 Apareceu aviso do "Controle Inteligente de Aplicativos" no Windows 11?</h4>
+        <p>
+          Em alguns notebooks novos com Windows 11 de fábrica, esse filtro bloqueia aplicativos fora da Microsoft Store.
+          Para liberar: pressione <code>Win + R</code> no teclado, cole <code>windowsdefender://appbrowser</code> e aperte <strong>Enter</strong>.
+          Depois clique em <strong>Configurações do Controle Inteligente de Aplicativos</strong> → <strong>Desativado</strong>.
+          <em>(O antivírus Windows Defender continua 100% ativo normalmente).</em>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      © 2026 Vértice IA • Distribuição Oficial Segura
+    </footer>
+  </div>
+
+  <script>
+    (async function carregarUltimaVersao() {
+      try {
+        const r = await fetch("https://api.github.com/repos/jgabrielmd100-art/vertice-ia-bot-releases/releases/latest");
+        if (!r.ok) return;
+        const data = await r.json();
+        const tag = data.tag_name || "";
+        const assets = Array.isArray(data.assets) ? data.assets : [];
+        const exe = assets.find(a => a.name && a.name.toLowerCase().endsWith(".exe")) || assets[0];
+        if (tag) {
+          document.getElementById("ver-pill").textContent = "Versão Oficial " + tag + " • Windows 10 / 11 (64-bits)";
+          document.getElementById("meta-ver").textContent = "📦 Versão " + tag;
+        }
+        if (exe && exe.browser_download_url) {
+          document.getElementById("btn-dl").href = exe.browser_download_url;
+          if (exe.size) {
+            const mb = (exe.size / (1024 * 1024)).toFixed(1);
+            document.getElementById("meta-size").textContent = "💾 Tamanho: " + mb + " MB";
+          }
+        }
+        if (data.body) {
+          const m = data.body.match(/([a-fA-F0-9]{64})/);
+          if (m) {
+            const wrap = document.getElementById("sha-wrap");
+            document.getElementById("sha-txt").textContent = "SHA-256: " + m[1].toLowerCase();
+            wrap.style.display = "inline-flex";
+          }
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
